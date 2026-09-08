@@ -12,6 +12,9 @@ integration
 
 ### Creating an application using the New Project Wizard
 ***
+
+<img width="600" alt="Wiki-NewApp-SelectProject" src="https://github.com/user-attachments/assets/a48513dc-7dad-4d94-8bf6-a26a0850eb0f" />
+
 1. Launch IntelliJ IDEA (make sure the plugin is already installed)
 2. On the welcome screen, click on the New Project... button.
 3. Select ColdFusion Application from the selection on the left.
