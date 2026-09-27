@@ -1,4 +1,4 @@
-Welcome to the IntelliLucee!
+# Welcome to the IntelliLucee!
 
 ***
 
@@ -8,7 +8,7 @@ This plugin is designed to work with the "free" Community edition of IntelliJ ID
 
 * Installation (JetBrains Marketplace)
 * [Installation (Snapshot/Manual Installation)](https://github.com/quetwo/intellilucee/wiki/Installation-(Manual-Installation))
-* Base Plugin Features
+* [Base Plugin Features](https://github.com/quetwo/intellilucee/wiki/Features)
 * [Creating a new CFML application](https://github.com/quetwo/intellilucee/wiki/Creating-a-new-CFML-application)
 * Formatting Configuration
-* Debugging CFML applications using the Lucee CFML Runtime
+* [Debugging CFML applications using the Lucee CFML Runtime](https://github.com/quetwo/intellilucee/wiki/Debugger)

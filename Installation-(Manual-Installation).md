@@ -1,4 +1,4 @@
-Installation (Manual Installation)
+# Installation (Manual, from snapshot)
 
 ***
 This guide will show you how to install this plugin using the "manual" method.  This allows you to install any snapshot or released version that you choose. Do note, that if you install the plugin using the manual method, it will not automatically update, nor will it notify you of available updates.  You will be responsible for finding, downloading and installing updates as they comes out.
