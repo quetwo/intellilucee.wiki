@@ -56,3 +56,5 @@
   * Re-format the open document based on the rules set in the IDE Settings.  Right-click anywhere in the editor and
   select `Format Document`
   * Formatting rules can be found in the IDE Settings, in the Tools sub-section. 
+* Documentation Browser
+  * Select the `CFML Documentation` icon within the editor to view and search the list of tags and functions available in the editor of your choice.  Right-click on the tag/function name in the search results to automatically add it to your code. 
